@@ -13,10 +13,10 @@ Schema of the PostgresQL database
 ## [API Documentation](./backend-routes)
 API backend routes
 
-## [Front End Routes](./front-end-routes)
+## [Front End Routes](./frontend-routes)
 React front end routes
 
-## [Wireframe](./front-end-routes)
+## [Wireframe](./wireframe)
 Rough sketch of the pages on the site
 
 ## [Production README](./production-readme)
