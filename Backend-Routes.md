@@ -1,6 +1,8 @@
 ## Search Page
 * Search for Shows:  GET _/api/search?arrive={date}&depart={date}&city={city}
   * Returns a list containing show objects that match the criteria
+* Reserve a spot at an upcoming show:  POST _/api/user/:userId/shows
+  * Returns the show object
 ## Users Profile
 * Get User data:  GET _/api/user/:userId
   * Returns an object containing the user's username, email, upcoming shows, past shows, and reviews
