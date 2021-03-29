@@ -1,1 +1,4 @@
-API routes go here
+## Home Page
+## Search Page
+## Users Profile
+## Band Profile
