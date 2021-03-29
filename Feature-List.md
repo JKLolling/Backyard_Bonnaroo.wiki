@@ -42,3 +42,4 @@
   - Optional: Band/Artist photo
   - Optional: Band/Artist song sample
 ### Multiple bands per show
+### Can filter search based on cost
