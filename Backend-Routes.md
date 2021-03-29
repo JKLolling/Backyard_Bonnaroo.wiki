@@ -8,6 +8,6 @@
   * Returns an object containing the user's username, email, upcoming shows, past shows, and reviews
 ## Band Profile
 * Get Band data:  GET _/api/artist/:artistId_
-  * Returns an object containing the artist's name, upcoming shows, past shows, and reviews
+  * Returns an object containing the artist's name, sample song, banner image, upcoming shows, past shows, and reviews
 * Post a review:  POST _/api/artist/:artistId/reviews_
   * Returns a copy of the recently made review object
