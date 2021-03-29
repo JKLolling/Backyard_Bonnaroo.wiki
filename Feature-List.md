@@ -41,3 +41,4 @@
   - Required: Time the concert/show starts
   - Optional: Band/Artist photo
   - Optional: Band/Artist song sample
+### Multiple bands per show
