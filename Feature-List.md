@@ -18,7 +18,7 @@
 ## User page (only available for logged in users)
 - Users can see a list of upcoming shows that they have reserved a spot at
 - Users can see past shows that they reserved a spot at and leave reviews of the show (star ratings + comment)
-- Users can see a list of the reviews they left of shows
+- Users can see a list of the reviews they've left
 
 ## Band/Artist page
 - A profile page for a band. Includes:
