@@ -10,7 +10,7 @@ List of features needed for the minimum viable product, MVP
 ## [Database Schema](./database-schema)
 Schema of the PostgresQL database
 
-## [API Documentation](./api-documentation)
+## [API Documentation](./backend-routes)
 API backend routes
 
 ## [Front End Routes](./front-end-routes)
