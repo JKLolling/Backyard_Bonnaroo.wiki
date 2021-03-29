@@ -11,8 +11,8 @@
 
 ## Viewing Upcoming Shows
 - Users can search using a date-range and a location to see a list of local shows in that area and time
-  - BONUS: Google Maps API integration. The list of shows is displayed as points on the map. 
-- Users can click on a show to see its details (Where, when, who, how much, a band pic and a sample song that can be played)
+  - This includes Google Maps API integration. The list of shows is displayed as points on the map. 
+- Users can click on a show/point to see its details (Where, when, who, how much, a band pic and a sample song that can be played)
 - Logged in users can reserve a spot at an upcoming show
 
 ## User page (only available for logged in users)
