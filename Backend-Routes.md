@@ -1,6 +1,11 @@
 ## Search Page
 * Search for Shows:  GET _/api/search?arrive={date}&depart={date}&city={city}
+  * Returns a list containing show objects that match the criteria
 ## Users Profile
-* Get User:  GET _/api/user/:userId
+* Get User data:  GET _/api/user/:userId
+  * Returns an object containing the user's username, email, upcoming shows, past shows, and reviews
 ## Band Profile
-* Get Band:  GET _/api/band/:bandId
+* Get Band data:  GET _/api/artist/:artistId
+  * Returns an object containing the artist's name, upcoming shows, past shows, and reviews
+* Post a review:  POST _/api/artist/:artistId/reviews
+  * Returns a copy of the recently made review object
