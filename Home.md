@@ -16,5 +16,8 @@ API backend routes
 ## [Front End Routes](./front-end-routes)
 React front end routes
 
+## [Wireframe](./front-end-routes)
+Rough sketch of the pages on the site
+
 ## [Production README](./production-readme)
 Discusses details about the application, the technologies used, and the team
