@@ -6,6 +6,8 @@
 ## Users Profile
 * Get User data:  GET _/api/user/:userId_
   * Returns an object containing the user's username, email, upcoming shows, past shows, and reviews
+* Drop a reservation:  DELETE _/api/user/:userId_/shows
+  * Returns the show that the user is no longer attending
 ## Band Profile
 * Get Band data:  GET _/api/artist/:artistId_
   * Returns an object containing the artist's name, sample song, banner image, upcoming shows, past shows, and reviews
