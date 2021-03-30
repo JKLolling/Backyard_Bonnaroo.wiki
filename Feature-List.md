@@ -48,3 +48,4 @@
   - Optional: Band/Artist song sample
 ### Multiple bands per show
 ### Can filter search based on cost
+### Users can bring guests (ie number of attendees)
